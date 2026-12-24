@@ -120,7 +120,23 @@
       });
     });
 
-    // 6. Lightweight tooltips for interactive SVG elements
+    // 6. Auto-open extended analysis dropdown when navigated via #analisi-estesa
+    function openIfExtendedHash() {
+      if (window.location.hash === "#analisi-estesa") {
+        const det = document.getElementById("analisi-estesa");
+        if (det && det.tagName === "DETAILS") det.open = true;
+      }
+    }
+    openIfExtendedHash();
+    window.addEventListener("hashchange", openIfExtendedHash);
+    document.querySelectorAll('a[href="#analisi-estesa"]').forEach((link) => {
+      link.addEventListener("click", () => {
+        const det = document.getElementById("analisi-estesa");
+        if (det && det.tagName === "DETAILS") det.open = true;
+      });
+    });
+
+    // 7. Lightweight tooltips for interactive SVG elements
     const tipNodes = document.querySelectorAll("[data-tip]");
     if (tipNodes.length > 0) {
       const tip = document.createElement("div");
