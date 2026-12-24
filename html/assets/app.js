@@ -11,7 +11,14 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    // 1. Theme toggle
+    // 1. Theme toggle (localized per <html lang>)
+    const pageLang = (root.getAttribute("lang") || "it").toLowerCase().slice(0, 2);
+    const themeLabels = {
+      it: { light: "Chiaro", dark: "Scuro", toLight: "Passa al tema chiaro", toDark: "Passa al tema scuro" },
+      en: { light: "Light", dark: "Dark", toLight: "Switch to light theme", toDark: "Switch to dark theme" },
+      es: { light: "Claro", dark: "Oscuro", toLight: "Cambiar al tema claro", toDark: "Cambiar al tema oscuro" },
+    }[pageLang] || { light: "Light", dark: "Dark", toLight: "Switch to light theme", toDark: "Switch to dark theme" };
+
     const themeBtn = document.getElementById("themeToggle");
     const sunIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>';
     const moonIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
@@ -19,8 +26,8 @@
     function syncThemeBtn() {
       if (!themeBtn) return;
       const isDark = root.getAttribute("data-theme") === "dark";
-      themeBtn.innerHTML = (isDark ? sunIcon : moonIcon) + '<span class="hide-sm">' + (isDark ? "Chiaro" : "Scuro") + "</span>";
-      themeBtn.setAttribute("aria-label", isDark ? "Passa al tema chiaro" : "Passa al tema scuro");
+      themeBtn.innerHTML = (isDark ? sunIcon : moonIcon) + '<span class="hide-sm">' + (isDark ? themeLabels.light : themeLabels.dark) + "</span>";
+      themeBtn.setAttribute("aria-label", isDark ? themeLabels.toLight : themeLabels.toDark);
     }
     syncThemeBtn();
     if (themeBtn) {
@@ -31,6 +38,13 @@
         syncThemeBtn();
       });
     }
+
+    // 1b. Remember language preference on switch click
+    document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        localStorage.setItem("manifesto_lang", btn.dataset.lang);
+      });
+    });
 
     // 2. Mobile sidebar drawer
     const menuBtn = document.getElementById("menuToggle");
