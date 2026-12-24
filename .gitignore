@@ -1,0 +1,16 @@
+# Local export archive
+sito zip.zip
+
+# LaTeX build artifacts & error logs
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+pdf/*_error.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

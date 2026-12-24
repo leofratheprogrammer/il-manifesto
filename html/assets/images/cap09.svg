@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe0f2"/>
+      <stop offset="58%" stop-color="#eaf1f8"/>
+      <stop offset="100%" stop-color="#fbf7ec"/>
+    </linearGradient>
+    <linearGradient id="dome9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#dce6f1"/>
+      <stop offset="100%" stop-color="#b6c6d9"/>
+    </linearGradient>
+    <linearGradient id="panel9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b5499"/>
+      <stop offset="100%" stop-color="#0f3c73"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1280" height="720" fill="url(#sky9)"/>
+  <!-- Horizon sun glow -->
+  <circle cx="640" cy="405" r="165" fill="#e8c888" opacity="0.26"/>
+  <circle cx="640" cy="405" r="88" fill="#c6923a" opacity="0.18"/>
+
+  <!-- Distant clean hills -->
+  <path d="M0,455 Q240,365 520,425 T1040,395 L1280,430 L1280,720 L0,720 Z" fill="#c9d8e7"/>
+  <path d="M0,505 Q320,445 690,480 T1280,460 L1280,720 L0,720 Z" fill="#dce6ef"/>
+
+  <!-- Clean ground planes -->
+  <rect y="510" width="1280" height="210" fill="#eef2f6"/>
+  <polygon points="0,550 1280,550 1280,720 0,720" fill="#e4eaf1"/>
+
+  <!-- Background Wind Turbines -->
+  <g stroke="#0f3c73" stroke-width="2" fill="#f8fafc">
+    <!-- Turbine 1 -->
+    <g transform="translate(175,445)">
+      <line x1="0" y1="0" x2="0" y2="-210" stroke="#464646" stroke-width="6"/>
+      <line x1="0" y1="-210" x2="-78" y2="-262" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <line x1="0" y1="-210" x2="88" y2="-228" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <line x1="0" y1="-210" x2="-10" y2="-115" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="0" cy="-210" r="8" fill="#c6923a" stroke="#0f3c73" stroke-width="2"/>
+    </g>
+    <!-- Turbine 2 -->
+    <g transform="translate(310,430)">
+      <line x1="0" y1="0" x2="0" y2="-250" stroke="#464646" stroke-width="7"/>
+      <line x1="0" y1="-250" x2="-10" y2="-358" stroke="#0f3c73" stroke-width="6" stroke-linecap="round"/>
+      <line x1="0" y1="-250" x2="96" y2="-198" stroke="#0f3c73" stroke-width="6" stroke-linecap="round"/>
+      <line x1="0" y1="-250" x2="-88" y2="-202" stroke="#0f3c73" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="-250" r="9" fill="#c6923a" stroke="#0f3c73" stroke-width="2"/>
+    </g>
+    <!-- Turbine 3 (right distance) -->
+    <g transform="translate(1095,438)">
+      <line x1="0" y1="0" x2="0" y2="-220" stroke="#464646" stroke-width="6"/>
+      <line x1="0" y1="-220" x2="-74" y2="-272" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <line x1="0" y1="-220" x2="82" y2="-242" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <line x1="0" y1="-220" x2="-8" y2="-128" stroke="#0f3c73" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="0" cy="-220" r="8" fill="#c6923a" stroke="#0f3c73" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Low-emission modern industrial skyline (far right) -->
+  <g transform="translate(865,375)">
+    <rect x="0" y="38" width="90" height="108" fill="#dce6f1" stroke="#0f3c73" stroke-width="1.8"/>
+    <rect x="85" y="6" width="84" height="140" fill="#f8fafc" stroke="#0f3c73" stroke-width="1.8"/>
+    <rect x="85" y="6" width="84" height="12" fill="#0f3c73"/>
+    <rect x="102" y="36" width="50" height="12" fill="#3b82f6" opacity="0.5"/>
+    <rect x="102" y="60" width="50" height="12" fill="#3b82f6" opacity="0.5"/>
+    <rect x="102" y="84" width="50" height="12" fill="#3b82f6" opacity="0.5"/>
+    <rect x="169" y="55" width="76" height="91" fill="#c8d6e6" stroke="#0f3c73" stroke-width="1.8"/>
+  </g>
+
+  <!-- Centerpiece: Sleek Small Modular Nuclear Reactor (SMR) Campus -->
+  <g transform="translate(410,275)">
+    <!-- Platform base -->
+    <rect x="-25" y="218" width="465" height="28" rx="4" fill="#f8fafc" stroke="#0f3c73" stroke-width="2"/>
+    <rect x="-25" y="238" width="465" height="8" fill="#0f3c73"/>
+
+    <!-- Connecting hall -->
+    <rect x="0" y="138" width="415" height="80" fill="#f8fafc" stroke="#0f3c73" stroke-width="2"/>
+    <rect x="0" y="138" width="415" height="12" fill="#0f3c73"/>
+    <rect x="0" y="150" width="415" height="4" fill="#c6923a"/>
+    <g fill="#7aa7d9" opacity="0.6" stroke="#0f3c73" stroke-width="1.2">
+      <rect x="26" y="168" width="42" height="28" rx="2"/>
+      <rect x="82" y="168" width="42" height="28" rx="2"/>
+      <rect x="288" y="168" width="42" height="28" rx="2"/>
+      <rect x="344" y="168" width="42" height="28" rx="2"/>
+    </g>
+
+    <!-- Twin Modular SMR Reactor Domes -->
+    <g transform="translate(65,12)">
+      <path d="M0,126 L0,62 A68,68 0 0 1 136,62 L136,126 Z" fill="url(#dome9)" stroke="#0f3c73" stroke-width="2.2"/>
+      <path d="M16,62 A52,52 0 0 1 120,62" fill="none" stroke="#c6923a" stroke-width="3.5"/>
+      <line x1="68" y1="-6" x2="68" y2="126" stroke="#0f3c73" stroke-width="1.2" opacity="0.32"/>
+      <rect x="46" y="88" width="44" height="38" fill="#0f3c73" opacity="0.14" stroke="#0f3c73" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(218,32)">
+      <path d="M0,106 L0,52 A60,60 0 0 1 120,52 L120,106 Z" fill="url(#dome9)" stroke="#0f3c73" stroke-width="2.2"/>
+      <path d="M14,52 A46,46 0 0 1 106,52" fill="none" stroke="#3b82f6" stroke-width="3"/>
+      <line x1="60" y1="0" x2="60" y2="106" stroke="#0f3c73" stroke-width="1.2" opacity="0.3"/>
+      <rect x="40" y="72" width="40" height="34" fill="#0f3c73" opacity="0.14" stroke="#0f3c73" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- Orderly Solar Array Rows (foreground left & right) -->
+  <g>
+    <!-- Left rows -->
+    <g transform="translate(55,568)">
+      <polygon points="0,32 105,0 135,0 30,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+      <polygon points="120,32 225,0 255,0 150,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+      <polygon points="240,32 345,0 375,0 270,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+      <g stroke="#7aa7d9" stroke-width="1" opacity="0.55">
+        <line x1="35" y1="21" x2="115" y2="21"/><line x1="55" y1="10" x2="128" y2="10"/>
+        <line x1="155" y1="21" x2="235" y2="21"/><line x1="175" y1="10" x2="248" y2="10"/>
+        <line x1="275" y1="21" x2="355" y2="21"/><line x1="295" y1="10" x2="368" y2="10"/>
+      </g>
+    </g>
+    <g transform="translate(20,620)">
+      <polygon points="0,42 130,0 165,0 35,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+      <polygon points="155,42 285,0 320,0 190,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+      <polygon points="310,42 440,0 475,0 345,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+    </g>
+
+    <!-- Right rows -->
+    <g transform="translate(830,568)">
+      <polygon points="30,32 0,0 30,0 135,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+      <polygon points="150,32 120,0 150,0 255,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+      <polygon points="270,32 240,0 270,0 375,32" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(770,620)">
+      <polygon points="35,42 0,0 35,0 165,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+      <polygon points="190,42 155,0 190,0 320,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+      <polygon points="345,42 310,0 345,0 475,42" fill="url(#panel9)" stroke="#0f3c73" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- Central High-Voltage Grid Conduit Accent -->
+  <g stroke="#c6923a" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M640,521 L640,585 L520,640"/>
+    <path d="M640,585 L760,640"/>
+  </g>
+  <circle cx="640" cy="585" r="7" fill="#0f3c73" stroke="#c6923a" stroke-width="2.5"/>
+
+  <line x1="0" y1="712" x2="1280" y2="712" stroke="#0f3c73" stroke-width="8"/>
+</svg>

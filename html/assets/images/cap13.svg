@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg13" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9fafc"/>
+      <stop offset="55%" stop-color="#eef3f9"/>
+      <stop offset="100%" stop-color="#f6f1e6"/>
+    </linearGradient>
+    <linearGradient id="barNavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b5499"/>
+      <stop offset="100%" stop-color="#0f3c73"/>
+    </linearGradient>
+    <linearGradient id="barSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6fa8e0"/>
+      <stop offset="100%" stop-color="#2c6eb5"/>
+    </linearGradient>
+    <linearGradient id="ribbon13" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f3c73"/>
+      <stop offset="65%" stop-color="#2062ad"/>
+      <stop offset="100%" stop-color="#c6923a"/>
+    </linearGradient>
+    <linearGradient id="area13" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f3c73" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0f3c73" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg13)"/>
+
+  <!-- Fine Architectural Grid -->
+  <g stroke="#d4dfec" stroke-width="1">
+    <line x1="0" y1="120" x2="1280" y2="120"/>
+    <line x1="0" y1="220" x2="1280" y2="220"/>
+    <line x1="0" y1="320" x2="1280" y2="320"/>
+    <line x1="0" y1="420" x2="1280" y2="420"/>
+    <line x1="0" y1="520" x2="1280" y2="520"/>
+    <line x1="0" y1="620" x2="1280" y2="620"/>
+    <line x1="160" y1="0" x2="160" y2="720"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="480" y1="0" x2="480" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="800" y1="0" x2="800" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+    <line x1="1120" y1="0" x2="1120" y2="720"/>
+  </g>
+
+  <!-- Abstract Geometric Horizon Ring -->
+  <circle cx="960" cy="240" r="210" fill="none" stroke="#c6923a" stroke-width="1.5" opacity="0.28"/>
+  <circle cx="960" cy="240" r="145" fill="#e9cfa0" opacity="0.16"/>
+
+  <!-- Translucent Rising Geometric Pillars (growth / resources) -->
+  <g opacity="0.92">
+    <rect x="130" y="455" width="76" height="165" rx="6" fill="url(#barSky)" opacity="0.45"/>
+    <rect x="240" y="410" width="76" height="210" rx="6" fill="url(#barSky)" opacity="0.56"/>
+    <rect x="350" y="365" width="76" height="255" rx="6" fill="url(#barNavy)" opacity="0.52"/>
+    <rect x="460" y="325" width="76" height="295" rx="6" fill="url(#barNavy)" opacity="0.62"/>
+    <rect x="570" y="290" width="76" height="330" rx="6" fill="url(#barSky)" opacity="0.66"/>
+    <rect x="680" y="255" width="76" height="365" rx="6" fill="url(#barNavy)" opacity="0.72"/>
+    <rect x="790" y="220" width="76" height="400" rx="6" fill="url(#barNavy)" opacity="0.80"/>
+    <rect x="900" y="185" width="76" height="435" rx="6" fill="url(#barNavy)" opacity="0.88"/>
+    <rect x="1010" y="150" width="76" height="470" rx="6" fill="#c6923a" opacity="0.88"/>
+  </g>
+
+  <!-- Crisp glass front architectural highlight bars -->
+  <g fill="#ffffff" opacity="0.18">
+    <rect x="130" y="455" width="18" height="165" rx="3"/>
+    <rect x="350" y="365" width="18" height="255" rx="3"/>
+    <rect x="680" y="255" width="18" height="365" rx="3"/>
+    <rect x="900" y="185" width="18" height="435" rx="3"/>
+    <rect x="1010" y="150" width="18" height="470" rx="3"/>
+  </g>
+
+  <!-- Graceful Descending Ribbon (debt reduction curve) -->
+  <path d="M80,175 C280,185 450,245 640,340 C830,435 980,475 1195,505 L1195,620 L80,620 Z" fill="url(#area13)"/>
+  <path d="M80,175 C280,185 450,245 640,340 C830,435 980,475 1195,505" fill="none" stroke="url(#ribbon13)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M80,192 C280,202 450,262 640,357 C830,452 980,492 1195,522" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- Geometric milestone nodes along curve (no text) -->
+  <g>
+    <circle cx="168" cy="181" r="11" fill="#ffffff" stroke="#0f3c73" stroke-width="5"/>
+    <circle cx="498" cy="272" r="11" fill="#ffffff" stroke="#0f3c73" stroke-width="5"/>
+    <circle cx="828" cy="422" r="11" fill="#ffffff" stroke="#2062ad" stroke-width="5"/>
+    <circle cx="1145" cy="498" r="13" fill="#c6923a" stroke="#ffffff" stroke-width="4"/>
+  </g>
+
+  <!-- Subtle Equilibrium Horizon Bar -->
+  <line x1="80" y1="620" x2="1200" y2="620" stroke="#0f3c73" stroke-width="3.5"/>
+  <rect x="80" y="620" width="1120" height="8" fill="#c6923a" opacity="0.65"/>
+
+  <!-- Minimalist architectural framing corners -->
+  <g stroke="#0f3c73" stroke-width="2" fill="none" opacity="0.25">
+    <path d="M44,86 L44,44 L86,44"/>
+    <path d="M1236,86 L1236,44 L1194,44"/>
+  </g>
+</svg>
